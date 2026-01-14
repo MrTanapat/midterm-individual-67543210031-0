@@ -108,6 +108,8 @@ npm start
 # Open browser: http://localhost:3000
 ```
 
+![localhost](Doc-img/localhost.png)
+
 ## 📝 API Endpoints
 | Method | Endpoint | Description | Validation / Constraints |
 | :--- | :--- | :--- | :--- |
